@@ -1,0 +1,1 @@
+It is a Student-Data-Organizer Project in which student's details are entered and downloaded to a text file and in the saved students record different operations such as  Adding Students and their details, Displaying Student details, Searching Students in the saved students record , Deleting Students details etc can be carried out.
